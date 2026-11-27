@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Qamar Imam Nadeem
 
-<!--
-**iamqamar/iamqamar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Backend Developer | Python & FastAPI**
 
-Here are some ideas to get you started:
+I build backend applications and REST APIs, working with Python, FastAPI, SQLAlchemy, and relational databases.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Current Focus
+- Backend development with FastAPI and SQLAlchemy.
+- SQL, PostgreSQL, and database design.
+- Building practical projects and improving software engineering fundamentals.
+
+### Tech Stack
+`Python` · `FastAPI` · `SQLAlchemy` · `Pydantic` · `PostgreSQL` · `SQLite` · `Git`
+
+### Exploring Next
+`TypeScript` · `React` · `GenAI` · `RAG` · `MCP`
+
+### Projects
+Explore my repositories to see what I'm building and learning.
