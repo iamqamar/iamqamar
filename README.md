@@ -10,10 +10,20 @@ I build backend applications and REST APIs, working with Python, FastAPI, SQLAlc
 - Building practical projects and improving software engineering fundamentals.
 
 ### Tech Stack
-`Python` · `FastAPI` · `SQLAlchemy` · `Pydantic` · `PostgreSQL` · `SQLite` · `Git`
+- `Python`
+- `FastAPI`
+- `SQLAlchemy`
+- `Pydantic`
+- `PostgreSQL`
+- `SQLite`
+- `Git`
 
 ### Exploring Next
-`TypeScript` · `React` · `GenAI` · `RAG` · `MCP`
+- `TypeScript`
+- `React`
+- `GenAI`
+- `RAG`
+- `MCP`
 
 ### Projects
 Explore my repositories to see what I'm building and learning.
